@@ -7,3 +7,4 @@ The version here is adapted for control over MQTT protocoll, so it can be integr
 The WIKI should explain the overview, functions and features that make this solution reliable.
 
 
+![Rastergrafik](https://github.com/SANTENO/MQTT_ZISTERNE/assets/89536046/de821174-8e47-47e4-b611-3d17bf044cb9)
